@@ -1,0 +1,4 @@
+*.iso
+rootfs/
+config.json
+*.env

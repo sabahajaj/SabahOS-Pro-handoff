@@ -1,0 +1,1 @@
+Final evidence from the latest candidate, tested with BIOS QEMU/TCG on ARM64 for 240 seconds and a fresh ext4 persistence partition. At capture the display was tty1, not LXQt. LightDM log was extracted from the persistence layer; final Xorg log was empty. The first candidate's Xorg and LightDM logs are included for comparison. QEMU serial output was empty.

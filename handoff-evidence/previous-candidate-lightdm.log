@@ -1,0 +1,54 @@
+[+0.06s] DEBUG: Logging to /var/log/lightdm/lightdm.log
+[+0.07s] DEBUG: Starting Light Display Manager 1.30.0, UID=0 PID=695
+[+0.07s] DEBUG: Loading configuration dirs from /usr/share/lightdm/lightdm.conf.d
+[+0.07s] DEBUG: Loading configuration from /usr/share/lightdm/lightdm.conf.d/50-disable-guest.conf
+[+0.07s] DEBUG: Loading configuration from /usr/share/lightdm/lightdm.conf.d/50-disable-log-backup.conf
+[+0.07s] DEBUG: Loading configuration from /usr/share/lightdm/lightdm.conf.d/50-greeter-wrapper.conf
+[+0.07s] DEBUG: Loading configuration from /usr/share/lightdm/lightdm.conf.d/50-guest-wrapper.conf
+[+0.07s] DEBUG: Loading configuration from /usr/share/lightdm/lightdm.conf.d/50-xserver-command.conf
+[+0.07s] DEBUG: Loading configuration from /usr/share/lightdm/lightdm.conf.d/60-lightdm-gtk-greeter.conf
+[+0.07s] DEBUG: Loading configuration dirs from /usr/local/share/lightdm/lightdm.conf.d
+[+0.07s] DEBUG: Loading configuration dirs from /etc/xdg/lightdm/lightdm.conf.d
+[+0.07s] DEBUG: Loading configuration from /etc/lightdm/lightdm.conf.d/50-sabahos-live.conf
+[+0.07s] DEBUG: Loading configuration from /etc/lightdm/lightdm.conf
+[+0.08s] DEBUG: Registered seat module local
+[+0.08s] DEBUG: Registered seat module xremote
+[+0.08s] DEBUG: Using D-Bus name org.freedesktop.DisplayManager
+[+0.27s] DEBUG: Using cross-namespace EXTERNAL authentication (this will deadlock if server is GDBus < 2.73.3)
+[+0.50s] DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
+[+0.66s] DEBUG: Monitoring logind for seats
+[+0.66s] DEBUG: New seat added from logind: seat0
+[+0.67s] DEBUG: Seat seat0: Loading properties from config section Seat:*
+[+0.67s] DEBUG: Seat seat0 has property CanMultiSession=no
+[+0.67s] DEBUG: Seat seat0: Starting
+[+0.67s] DEBUG: Seat seat0: Creating user session
+[+0.75s] WARNING: Error getting user list from org.freedesktop.Accounts: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Accounts was not provided by any .service files
+[+0.78s] DEBUG: Loading user config from /etc/lightdm/users.conf
+[+1.09s] DEBUG: User sabah added
+[+1.52s] DEBUG: Seat seat0: Creating display server of type x
+[+1.99s] DEBUG: Seat seat0: Plymouth is running on VT 1, but this is less than the configured minimum of 7 so not replacing it
+[+1.99s] DEBUG: Quitting Plymouth
+[+2.45s] DEBUG: Using VT 7
+[+2.46s] DEBUG: Seat seat0: Starting local X display on VT 7
+[+2.49s] DEBUG: XServer 0: Logging to /var/log/lightdm/x-0.log
+[+2.52s] DEBUG: XServer 0: Writing X server authority to /var/run/lightdm/root/:0
+[+2.55s] DEBUG: XServer 0: Launching X Server
+[+2.64s] DEBUG: Launching process 705: /usr/bin/X -core :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+[+2.67s] DEBUG: XServer 0: Waiting for ready signal from X server :0
+[+2.73s] DEBUG: Acquired bus name org.freedesktop.DisplayManager
+[+3.07s] DEBUG: Registering seat with bus path /org/freedesktop/DisplayManager/Seat0
+[+72.00s] DEBUG: Got signal 10 from process 705
+[+72.01s] DEBUG: XServer 0: Got signal from X server :0
+[+72.01s] DEBUG: XServer 0: Connecting to XServer :0
+[+72.20s] DEBUG: Seat seat0: Display server ready, starting session authentication
+[+72.23s] DEBUG: Session pid=725: Started with service 'lightdm-autologin', username 'sabah'
+[+75.42s] DEBUG: Session pid=725: Authentication complete with return value 0: Success
+[+75.42s] DEBUG: Seat seat0: Session authenticated, running command
+[+75.42s] DEBUG: Registering session with bus path /org/freedesktop/DisplayManager/Session0
+[+75.69s] DEBUG: Session pid=725: Running command /usr/sbin/lightdm-session startlxqt
+[+75.73s] DEBUG: Creating shared data directory /var/lib/lightdm-data/sabah
+[+75.80s] DEBUG: Session pid=725: Logging to .xsession-errors
+[+91.28s] DEBUG: Activating VT 7
+[+91.34s] DEBUG: Activating login1 session c1
+[+91.54s] DEBUG: Seat seat0 changes active session to c1
+[+91.54s] DEBUG: Session c1 is already active

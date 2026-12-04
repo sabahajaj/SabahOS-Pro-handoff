@@ -1,0 +1,7 @@
+grub-common
+grub-pc-bin
+grub-efi-amd64-bin
+xorriso
+mtools
+plymouth
+plymouth-themes

@@ -1,0 +1,9 @@
+binfmt-support
+grub-common
+mtools
+ovmf
+qemu-system-x86
+qemu-user-static
+qemu-utils
+squashfs-tools
+xorriso

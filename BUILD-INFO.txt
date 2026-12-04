@@ -1,0 +1,10 @@
+SabahOS Pro build record — candidate not approved
+Date UTC: 2026-12-04
+Base: Ubuntu 24.04.5 LTS Noble, amd64 Ubuntu Base
+Candidate: /home/ubuntu/sabahos-build/SabahOS-Pro-candidate-bootfix.iso
+Bytes: 1793996800
+SHA256: 9257d734883e185287d43993131cd0368d8e782cb401d4402d63e90b44f6bef0
+Boot image checks: ISO/El Torito BIOS and UEFI entries detected; size below 2 GiB.
+Test: QEMU BIOS, ARM64 host with TCG, 240-second capture; screen remained at tty1, not LXQt desktop. LightDM started late and Xorg had not logged readiness at capture. The configured Plymouth timeout produced a visible FAILED service message. Persistence was detected and boot logs were written, but graphical-session persistence was not verified.
+Release decision: Do not replace /home/ubuntu/sabahos-build/SabahOS-Pro.iso until graphical boot within 4 minutes and persistence are demonstrated.
+Limitations: VMware and physical hardware were not tested; no idle-RAM measurement; Wi-Fi, Bluetooth, PS/2, USB, audio/video, installer and application workflows were not comprehensively validated.
